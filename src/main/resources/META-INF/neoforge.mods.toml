@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "okmshapeswitch"
+version = "${version}"
+displayName = "[OKM附属] 一键连锁形状切换+ (Neo)"
+authors = "okmplus"
+logoFile = "icon.png"
+description = '''
+[OKMNF] 一键连锁(Neo)Forge 的附属模组。
+
+Shift + 滚轮切换挖掘形状，准星对准方块时线框预览会连锁的方块，V 键开关预览。
+需要同时安装 OneKeyMiner(Neo)Forge 1.6.x。
+'''
+
+[[dependencies.okmshapeswitch]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.8.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.okmshapeswitch]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.8,1.21.9)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.okmshapeswitch]]
+modId = "onekeyminer"
+type = "required"
+versionRange = "[1.6.0,)"
+ordering = "NONE"
+side = "CLIENT"
